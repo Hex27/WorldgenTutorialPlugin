@@ -164,3 +164,8 @@ fabric.properties
 .idea/caches/build_file_checksums.ser
 
 .gradle
+# Ignore Gradle build output directory
+build
+
+# Ignore Kotlin plugin data
+.kotlin

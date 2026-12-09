@@ -21,5 +21,5 @@ repositories {
 
 dependencies {
     // Pick only one of these and read the comment in the repositories block.
-    compileOnly("org.spigotmc:spigot-api:1.20.5-R0.1-SNAPSHOT") // The Spigot API with no shadowing. Requires the OSS repo.
+    compileOnly("org.spigotmc:spigot-api:26.4-R0.1-SNAPSHOT") // The Spigot API with no shadowing. Requires the OSS repo.
 }
