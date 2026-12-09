@@ -5,6 +5,7 @@ import java.util.Random;
 import org.bukkit.Location;
 import org.bukkit.Material;
 import org.bukkit.TreeType;
+import org.bukkit.block.Biome;
 import org.bukkit.generator.BlockPopulator;
 import org.bukkit.generator.LimitedRegion;
 import org.bukkit.generator.WorldInfo;
@@ -39,8 +40,9 @@ public class WorldGenTutorialBlockPopulator extends BlockPopulator {
 		for(int rawX = chunkX*16; rawX < chunkX*16+16; rawX++)
         	for(int rawZ = chunkZ*16; rawZ < chunkZ*16+16; rawZ++)
 			{
+                var biome = limitedRegion.getBiome(rawX, 50, rawZ);
         		//A one in 6 chance
-        		if(random.nextInt(6) == 0) {
+        		if(random.nextInt(6) == 0 && biome == Biome.PLAINS) {
         			y = getHighestGrassBlock(worldInfo, limitedRegion, rawX, rawZ);
         			if(y != worldInfo.getMinHeight())
         				limitedRegion.setType(rawX,  y+1, rawZ, Material.SHORT_GRASS);
